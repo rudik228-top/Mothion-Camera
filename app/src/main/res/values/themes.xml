@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.MothionCamera" parent="Theme.MaterialComponents.Light" />
+</resources>
